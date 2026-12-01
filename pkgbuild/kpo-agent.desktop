@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KPO Agent
+Name[da]=KPO Agent
+Comment=Start Grok Build or local Hermes
+Comment[da]=Start Grok Build eller lokal Hermes
+Exec=kpo-agent
+Icon=kpo-agent
+Terminal=false
+Categories=Utility;
+StartupWMClass=kpo-agent

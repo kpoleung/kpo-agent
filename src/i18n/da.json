@@ -1,0 +1,17 @@
+{
+  "KPO Agent": "KPO Agent",
+  "Choose Grok Build or a local Hermes model, then start it.": "Vælg Grok Build eller en lokal Hermes-model, og start den.",
+  "Grok Build": "Grok Build",
+  "Hermes": "Hermes",
+  "Model": "Model",
+  "Start Hermes · %1": "Start Hermes · %1",
+  "Start Grok Build": "Start Grok Build",
+  "Could not start. The model is not in the Hermes list.": "Kunne ikke starte. Modellen er ikke på Hermes-listen.",
+  "Could not start %1.": "Kunne ikke starte %1.",
+  "Shortcuts": "Genveje",
+  "Space  Start": "Mellemrum  Start",
+  "G  Grok Build": "G  Grok Build",
+  "H  Hermes": "H  Hermes",
+  "Q  Quit": "Q  Afslut",
+  "?  Show or hide this list": "?  Vis eller skjul denne liste"
+}
